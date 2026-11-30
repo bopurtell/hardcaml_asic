@@ -4,9 +4,7 @@
 
 An OCaml/Hardcaml library and command-line toolkit for declaring ASIC chip targets,
 emitting immutable implementation inputs, running an open-source physical flow,
-and retaining integrity-checked results. `hardcaml_asic` is an independent
-[MIT-licensed](LICENSE) project built on Hardcaml; it is not developed or
-maintained by Jane Street. No hardware workbench is required.
+and retaining integrity-checked results. `hardcaml_asic` is an independent project; It is not developed, sponsored, or maintained by Jane Street. No workbench (Silver) is required.
 
 [Online documentation](https://bopurtell.github.io/clockmaker-docs/hardcaml-asic/) ·
 [Local documentation](docs/README.md)
