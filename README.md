@@ -15,11 +15,8 @@ maintained by Jane Street. No hardware workbench is required.
 
 ### 1. Install the prerequisites and clone
 
-Use Linux with Bash, Git, opam, Python 3.9+, and the usual compiler/build tools.
-For physical execution you will also need Docker (working daemon access), Nix,
-network access and disk space for the PDK and container image. The synthesis
-demo uses a six-worker execution budget; Docker must have at least six CPUs
-available. Neither Docker nor Nix is needed for simulation or bundle generation.
+Requires Bash (duh), Git, opam, Python 3.9+, docker (daemon), Nix, and some reasonable amount of disk space. 
+Synthesis demo uses 6-job budget. Docker/Nix aren't necessary for simulation or bundle generation. 
 
 The tested OCaml environment uses OxCaml `5.2.0+ox`, Dune `3.24.2`, and
 Hardcaml/Core `v0.18~preview.130.106+341`. Ordinary stock OCaml is not the
